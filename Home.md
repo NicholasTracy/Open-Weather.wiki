@@ -1,6 +1,7 @@
 
----
-###Welcome to the Open-Weather wiki!
+***
 
-TO DO:
+## Welcome to the Open-Weather wiki!
+
+**TO DO:**
 Create the wiki :)
