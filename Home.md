@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://github.com/NicholasTracy/Open-Weather/blob/master/openweather_logo.png" alt="Open-Weather Logo" style="max-width:40%;max-height:40%;"/>
+</p>
 
 ***
 
