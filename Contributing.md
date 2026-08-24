@@ -10,3 +10,5 @@ Short version:
 4. Send a pull request. CI and path labels run automatically.
 
 Do not add cloud accounts, required subscriptions, or telemetry. Weather stays on the user’s machine.
+
+Dependabot PRs are auto-merged only when CI is green and an AI / safety review approves. If `master` goes red after that merge, automation reverts it and opens a **needs-human-review** issue.
